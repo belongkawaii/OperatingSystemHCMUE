@@ -22,7 +22,7 @@ export default function Control({
           <div className="icon-wrapper control-icon">
             <Settings2 size={18} />
           </div>
-          <h2>Controls - v2</h2>
+          <h2>Controls</h2>
         </div>
       </div>
       
