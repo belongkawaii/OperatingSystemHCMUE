@@ -22,7 +22,7 @@ export default function Control({
           <div className="icon-wrapper control-icon">
             <Settings2 size={18} />
           </div>
-          <h2>Controls</h2
+          <h2>Controls</h2>
         </div>
       </div>
       
@@ -94,7 +94,7 @@ export default function Control({
               <div className="progress-bar-fill" style={{ width: `${pct}%` }}></div>
             );
           })()}
-        </div>
+        </div
         {finished && (
           <div className="simulation-complete">
             <Check size={14} className="text-success" />
