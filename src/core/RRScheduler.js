@@ -48,7 +48,7 @@ export class RRScheduler extends Scheduler {
     executeStep() {
         super.executeStep();
         if (this._runningProcess) {
-            this._quantumLeft;
+            this._quantumLeft--;
         }
     }
 }
